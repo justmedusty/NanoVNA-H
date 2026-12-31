@@ -3,6 +3,9 @@
 # NOTE: Can be overridden externally.
 #
 
+#Unpack the ChibiOS archive if not yet done
+DUMMY:=$(shell [ -d ChibiOS ] || 7z x ChibiOS.7z)
+
 #Build target
 ifeq ($(TARGET),)
   TARGET = F072
